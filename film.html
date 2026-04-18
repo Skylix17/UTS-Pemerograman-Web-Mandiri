@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rekomendasi Film</title>
+    <link rel="stylesheet" href="style_film.css">
+</head>
+    <body>
+        <header class="header">
+            <h1 id="title">The Movie</h1>
+            <form id="searchForm">
+                <input 
+                    id="search" 
+                    type="text" 
+                    placeholder="search" 
+                    class="searchInput">
+            </form>
+        </header>
+
+        <div id="moviesElement"></div>
+            <div class="pagination">
+                <div id="prev">Prev</div>
+                <div id="currentPage"></div>
+                <div id="next">Next</div>
+            </div>
+
+        <audio controls loop autoplay>
+            <source src="assets/Lagu/【30分耐久フリーBGM】3_03_PM___しゃろう【公式】(128k).mp3" type="audio/mpeg">
+        </audio>
+        <script src="script.js"></script>
+    </body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+    <body>
+        <header class="header">
+            <div class="logo">
+                <img src="assets/icon/24-hours.png" alt="logo" class="logo-img">
+                <h1><a href="home.html" class="logo-title">Skylix</a></h1>
+            </div>
+            <nav class="navbar">
+                <ul class="ul-navbar">
+                    <li class="li-navbar"><a href="about.html" class="a-navbar">ABOUT ME</a></li>
+                    <li class="li-navbar"><a href="ulasan.html" class="a-navbar">ULASAN</a></li>
+                    <li class="li-navbar"><a href="https://wa.me/+6281222298" class="a-navbar">KONTAK</a></li>
+                </ul>
+            </nav>
+            <button class="btn-cta" onclick="redirInstagram()">Follow me</button>
+        </header>
+
+        <section class="container-intro">
+            <div class="intro">
+                <p class="title">hallo semuanya, Skylix here</p>
+                <p class="description">hari ini kita akan membahas Apa Itu Film</p>
+            </div>
+        </section>
+
+        <section class="countainer-video1">
+            <div class="video-wrapper">
+                <iframe
+                    class=""
+                    src="https://www.youtube.com/embed/dX1ksF97zp0?si=aN6Wm1cAJslbdbtM"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </section>
+
+        <section class="parallax">
+            <div class="rekomendasi">
+                <p class="title-rekomendasi">Dibawah ini</p>
+                <p class="description-rekomendasi">Beberapa rekomendasi Film yang cukup menarik</p>
+                <div class="mt-10">
+                    <a href="film.html" class="btn">Selengkapnya</a>
+                </div>
+            </div>
+         
+            <section class="container-cards">
+                <div class="card">
+                    <div class="card-items">
+                        <img src="assets/icon/24-hours.png" alt="icon 1" class="icon">
+                        <p class="card-title">Kedepannya</p>
+                        <p class="card-description">untuk materi kedepannya coming soon</p>                   
+                    </div>
+                    <div class="card-items">
+                        <img src="assets/icon/best-price.png" alt="icon 2" class="icon">
+                        <p class="card-title">Best Price</p>
+                        <p class="card-description">saya programmer murah</p>                   
+                    </div>
+                    <div class="card-items">
+                        <img src="assets/icon/contact.png" alt="icon 3" class="icon">
+                        <p class="card-title">Ulasan</p>
+                        <p class="card-description">ulasan kalian akan saya baca</p>                   
+                    </div>
+                </div>
+            </section>
+        </section>
+        
+        <footer class="footer">
+            <p class="title">&copy;2026 Skylix website.</p>
+        </footer>
+         
+        <script>
+            function redirInstagram() {
+                window.location.href = "https://instagram.com/rivaldipebriawan_17"
+            }
+        </script>
+    </body>
+</html>
